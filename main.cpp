@@ -28,7 +28,7 @@ bool BadFunctionDetect(string line, string FuncType) {
                 if (line[i - 1] == prefixes[j]) {
                     break;
                 }
-                j++;
+                j+=1;
             }
 
             if (j == sizeof(prefixes) / sizeof(prefixes[0])) {
