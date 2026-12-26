@@ -38,9 +38,8 @@ bool BadFunctionDetect(string line, string FuncType) {
 
         size_t end = i + FuncType.length();
 
-        while (end < line.length() &&
-            (line[end] == ' ' || line[end] == '\t')) {
-            end++;
+        while (end < line.length() && (line[end] == ' ' || line[end] == '\t')) {
+            end+=1;
         }
 
         if (validPrefix && end < line.length() && line[end] == '(') {
